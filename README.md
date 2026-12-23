@@ -11,17 +11,17 @@
 
 <br>
 
-<img src="assets/title-projects.svg" alt="En funcionamiento" width="100%">
+<img src="assets/title-projects.svg" alt="En funcionamiento" height="34">
 
-<a href="https://hjarque.com"><img src="assets/card-home.svg" alt="hjarque.com: quién soy y qué puedo hacer por un negocio" width="100%"></a>
+<p align="center"><a href="https://hjarque.com"><img src="assets/card-home.svg" alt="hjarque.com: quién soy y qué puedo hacer por un negocio" width="70%"></a></p>
 
-<a href="https://portfolio.hjarque.com"><img src="assets/card-portfolio.svg" alt="Portfolio: tipos de web, precios y forma de trabajo" width="100%"></a>
+<p align="center"><a href="https://portfolio.hjarque.com"><img src="assets/card-portfolio.svg" alt="Portfolio: tipos de web, precios y forma de trabajo" width="70%"></a></p>
 
-<a href="https://demos.hjarque.com"><img src="assets/card-demos.svg" alt="Demos: ocho negocios inventados para probarlos como reales" width="100%"></a>
+<p align="center"><a href="https://demos.hjarque.com"><img src="assets/card-demos.svg" alt="Demos: ocho negocios inventados para probarlos como reales" width="70%"></a></p>
 
 <br>
 
-<img src="assets/title-areas.svg" alt="De qué me encargo" width="100%">
+<img src="assets/title-areas.svg" alt="De qué me encargo" height="34">
 
 **Frontend.** Interfaces adaptables, pensadas primero para el móvil.
 
@@ -45,17 +45,7 @@
 
 <br>
 
-<img src="assets/title-how.svg" alt="Cómo trabajo" width="100%">
-
-- **Primero entender.** Antes de escribir código, dejamos claro qué hace falta y qué no.
-- **Sin sorpresas.** Se ve antes de publicarse.
-- **Hecho para durar.** Código ordenado, que se pueda mantener y ampliar.
-
-Más de un año de experiencia en el sector tecnológico, incluido el entorno fintech, donde la fiabilidad no es opcional.
-
-<br>
-
-<img src="assets/title-activity.svg" alt="Actividad" width="100%">
+<img src="assets/title-activity.svg" alt="Actividad" height="34">
 
 <img src="https://raw.githubusercontent.com/HectorJarque/HectorJarque/output/isocalendar.svg" alt="Calendario de actividad de los últimos meses" width="100%">
 
@@ -70,7 +60,5 @@ I turn an idea or a need into something that works: a website, an application or
 - **Mobile:** native Android applications.
 - **Data:** modelling and persistence in document and relational databases.
 - **Infrastructure:** self-hosted deployment: containers on Proxmox, Docker, nginx and Cloudflare Tunnel.
-
-Over a year of experience in tech, including fintech, where reliability is not optional.
 
 </details>
