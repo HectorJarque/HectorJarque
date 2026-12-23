@@ -1,91 +1,67 @@
-<!-- Firmado por Héctor Jarque. AKA Kallik -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img src="assets/header-light.svg" alt="Héctor Jarque, desarrollador de software. Webs, aplicaciones y lo que hay detrás." width="100%">
+</picture>
 
-<!-- ===== HEADER ===== -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:2fa89a&height=200&section=header&text=Héctor%20Jarque&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20(Kotlin%20%7C%20Spring%20Boot%20%7C%20Angular)&descAlignY=58&descSize=16&descColor=8b949e" alt="Header banner"/>
+<br>
 
-<!-- ===== TYPE INTRO ===== -->
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=2FA89A&center=true&vCenter=true&width=700&height=60&lines=Full-Stack+Developer+(Kotlin+%2B+Spring+%2B+Angular);Building+end-to-end+applications;Clean+architecture+%7C+scalable+systems;Fintech+experience" alt="Typing intro"/>
-</p>
+Convierto una idea o una necesidad en algo que funciona: una web, una aplicación o el sistema que la sostiene. Y lo explico sin tecnicismos.
 
-<!-- ===== STATUS BADGES ===== -->
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=HectorJarque&style=for-the-badge&color=2fa89a&label=PROFILE+VIEWS" alt="Profile Views"/>
-  &nbsp;
-  <img src="https://img.shields.io/badge/Focus-Full%20Stack-2fa89a?style=for-the-badge&logoColor=white" alt="Focus: Full Stack"/>
-  &nbsp;
-  <img src="https://img.shields.io/badge/Open%20To-New%20Opportunities-3fb950?style=for-the-badge&logoColor=white" alt="Open to new opportunities"/>
-</p>
+[**hjarque.com**](https://hjarque.com) &nbsp;·&nbsp; [Portfolio](https://portfolio.hjarque.com) &nbsp;·&nbsp; [Demos](https://demos.hjarque.com) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/hjarque/)
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/hector-jarque-developer/">
-    <img src="https://img.shields.io/badge/LinkedIn-161b22?style=flat-square&logo=linkedin&logoColor=2fa89a" alt="LinkedIn"/>
-  </a>
-</p>
+## En funcionamiento
 
----
+<table>
+  <tr>
+    <td width="50%"><a href="https://hjarque.com"><img src="assets/home.png" alt="Captura de hjarque.com"></a></td>
+    <td width="50%"><b><a href="https://hjarque.com">hjarque.com</a></b><br>Quién soy y qué puedo hacer por un negocio.</td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="https://portfolio.hjarque.com"><img src="assets/portfolio.png" alt="Captura del portfolio"></a></td>
+    <td width="50%"><b><a href="https://portfolio.hjarque.com">Portfolio</a></b><br>Tipos de web, precios orientativos y forma de trabajo.</td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="https://demos.hjarque.com"><img src="assets/demos.png" alt="Captura de las demos"></a></td>
+    <td width="50%"><b><a href="https://demos.hjarque.com">Demos</a></b><br>Ocho negocios inventados para probar como si fueran reales.</td>
+  </tr>
+</table>
 
-## Tech Stack
+## De qué me encargo
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=kotlin,spring,angular,typescript,javascript,mongodb,git,github,html,css&theme=dark" alt="Main tech stack icons"/>
-</p>
+| | |
+|---|---|
+| **Frontend** | Interfaces con Angular y TypeScript, adaptables y pensadas primero para el móvil. |
+| **Backend** | APIs REST con Kotlin y Spring Boot, con una separación clara entre capas. |
+| **Datos** | Modelado y persistencia en bases de datos documentales y relacionales: MongoDB y PostgreSQL. |
+| **Infraestructura** | Despliegue en servidor propio: contenedores en Proxmox, Docker, nginx y Cloudflare Tunnel. |
 
-<p align="center">
-  <b>Main stack:</b> Kotlin • Spring Boot • Angular • TypeScript
-</p>
+## Cómo trabajo
 
----
+- **Primero entender.** Antes de escribir código, dejamos claro qué hace falta y qué no.
+- **Sin sorpresas.** Se ve antes de publicarse.
+- **Hecho para durar.** Código ordenado, que se pueda mantener y ampliar.
 
-## Other tools & exposure
+Más de un año de experiencia en el sector tecnológico, incluido el entorno fintech, donde la fiabilidad no es opcional.
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=nestjs,python,postgres,docker,java&theme=dark" alt="Other tools and exposure icons"/>
-</p>
+## Tecnología
 
----
+<img src="https://skillicons.dev/icons?i=kotlin,spring,angular,ts,mongodb,postgres,docker,linux,git" alt="Kotlin, Spring Boot, Angular, TypeScript, MongoDB, PostgreSQL, Docker, Linux y Git" height="40">
 
-## About
+## Actividad
 
-Full-Stack developer working with **Kotlin, Spring Boot and Angular**, building
-complete applications from backend to frontend with a focus on structure and
-maintainability.
+<img src="https://raw.githubusercontent.com/HectorJarque/HectorJarque/output/isocalendar.svg" alt="Calendario de actividad de los últimos meses" width="100%">
 
-Experience in fintech environments where reliability, consistency and clean
-architecture matter.
+<details>
+<summary><b>English</b></summary>
+<br>
 
-I focus on:
+I turn an idea or a need into something that works: a website, an application or the system behind it. And I explain it without jargon.
 
-- Designing scalable backend systems with Kotlin + Spring Boot
-- Building responsive and structured frontend apps with Angular
-- Connecting both layers through clean and well-defined APIs
-- Thinking in end-to-end system design, not isolated features
+- **Frontend:** responsive, mobile-first interfaces with Angular and TypeScript.
+- **Backend:** REST APIs with Kotlin and Spring Boot, with a clear separation between layers.
+- **Data:** modelling and persistence in document and relational databases: MongoDB and PostgreSQL.
+- **Infrastructure:** self-hosted deployment: containers on Proxmox, Docker, nginx and Cloudflare Tunnel.
 
-Outside coding: automation, music, and gaming.
+Over a year of experience in tech, including fintech, where reliability is not optional.
 
----
-
-## GitHub Activity
-
-<!-- <p align="center">
-  <img height="165em" src="https://github-readme-stats-sigma-five.vercel.app/api?username=HectorJarque&show_icons=true&theme=tokyonight&hide_border=true&title_color=2fa89a&icon_color=2fa89a&count_private=true" alt="GitHub Stats"/>
-  <img height="165em" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=HectorJarque&layout=compact&theme=tokyonight&hide_border=true&langs_count=20&count_private=true&include_all_commits=true&hide=html,css&title_color=2fa89a" alt="Top Languages"/>
-</p> 
---> 
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/HectorJarque/HectorJarque/output/isocalendar.svg" alt="Isometric commit calendar"/>
-</p>
-
----
-
-## Current focus
-
-- Improving software design and architectural thinking across frontend and
-  backend.
-- Building scalable full-stack systems with Kotlin, Spring Boot and Angular.
-- Designing clean APIs and maintainable frontend-backend integrations.
-- Strengthening understanding of system design and software architecture.
-
-<!-- ===== FOOTER ===== -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:2fa89a&height=200&section=footer&animation=fadeIn&fontAlignY=38&desc=&descAlignY=58&descSize=16&descColor=8b949e" alt="Footer banner"/>
+</details>
