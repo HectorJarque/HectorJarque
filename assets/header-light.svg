@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+<style>@keyframes lift{0%,22%{transform:translateY(-12px)}28%,94%{transform:translateY(0)}100%{transform:translateY(-12px)}}@keyframes t{0%,22%{fill:#1f7f74}28%,94%{fill:#eef0f2}100%{fill:#1f7f74}}@keyframes l{0%,22%{fill:#18655c}28%,94%{fill:#d5d9de}100%{fill:#18655c}}@keyframes r{0%,22%{fill:#124f48}28%,94%{fill:#c3c8ce}100%{fill:#124f48}}@keyframes w{0%,22%{fill:#1f7f74}28%,94%{fill:#59636e}100%{fill:#1f7f74}}.g0{animation-name:lift;animation-duration:8s;animation-iteration-count:infinite;animation-delay:0s;animation-timing-function:ease-in-out}.t0{animation-name:t;animation-duration:8s;animation-iteration-count:infinite;animation-delay:0s;animation-timing-function:ease-in-out}.l0{animation-name:l;animation-duration:8s;animation-iteration-count:infinite;animation-delay:0s;animation-timing-function:ease-in-out}.r0{animation-name:r;animation-duration:8s;animation-iteration-count:infinite;animation-delay:0s;animation-timing-function:ease-in-out}.w0{animation-name:w;animation-duration:8s;animation-iteration-count:infinite;animation-delay:0s;animation-timing-function:ease-in-out}.g1{animation-name:lift;animation-duration:8s;animation-iteration-count:infinite;animation-delay:2s;animation-timing-function:ease-in-out}.t1{animation-name:t;animation-duration:8s;animation-iteration-count:infinite;animation-delay:2s;animation-timing-function:ease-in-out}.l1{animation-name:l;animation-duration:8s;animation-iteration-count:infinite;animation-delay:2s;animation-timing-function:ease-in-out}.r1{animation-name:r;animation-duration:8s;animation-iteration-count:infinite;animation-delay:2s;animation-timing-function:ease-in-out}.w1{animation-name:w;animation-duration:8s;animation-iteration-count:infinite;animation-delay:2s;animation-timing-function:ease-in-out}.g2{animation-name:lift;animation-duration:8s;animation-iteration-count:infinite;animation-delay:4s;animation-timing-function:ease-in-out}.t2{animation-name:t;animation-duration:8s;animation-iteration-count:infinite;animation-delay:4s;animation-timing-function:ease-in-out}.l2{animation-name:l;animation-duration:8s;animation-iteration-count:infinite;animation-delay:4s;animation-timing-function:ease-in-out}.r2{animation-name:r;animation-duration:8s;animation-iteration-count:infinite;animation-delay:4s;animation-timing-function:ease-in-out}.w2{animation-name:w;animation-duration:8s;animation-iteration-count:infinite;animation-delay:4s;animation-timing-function:ease-in-out}.g3{animation-name:lift;animation-duration:8s;animation-iteration-count:infinite;animation-delay:6s;animation-timing-function:ease-in-out}.t3{animation-name:t;animation-duration:8s;animation-iteration-count:infinite;animation-delay:6s;animation-timing-function:ease-in-out}.l3{animation-name:l;animation-duration:8s;animation-iteration-count:infinite;animation-delay:6s;animation-timing-function:ease-in-out}.r3{animation-name:r;animation-duration:8s;animation-iteration-count:infinite;animation-delay:6s;animation-timing-function:ease-in-out}.w3{animation-name:w;animation-duration:8s;animation-iteration-count:infinite;animation-delay:6s;animation-timing-function:ease-in-out}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect x="1" y="1" width="1198" height="358" rx="16" fill="#ffffff" stroke="#d1d9e0" stroke-width="2"/>
+<text x="68" y="178" font-size="76" font-weight="700" letter-spacing="-1.5" fill="#1f2328">Héctor Jarque</text>
+<text x="70" y="236" font-size="34" fill="#59636e">Desarrollador de software</text>
+<line x1="989" y1="282" x2="1012" y2="282" stroke="#b6bcc3" stroke-width="1.5" stroke-dasharray="3 5"/>
+<text class="w3" x="1028" y="290" font-size="24" font-weight="600" fill="#59636e">Despliegue</text>
+<g class="g3">
+<path class="l3" d="M725 282L850 318v14L725 296Z" fill="#d5d9de"/>
+<path class="r3" d="M975 282L850 318v14L975 296Z" fill="#c3c8ce"/>
+<path class="t3" d="M850 246L975 282L850 318L725 282Z" fill="#eef0f2"/>
+</g>
+<line x1="989" y1="212" x2="1012" y2="212" stroke="#b6bcc3" stroke-width="1.5" stroke-dasharray="3 5"/>
+<text class="w2" x="1028" y="220" font-size="24" font-weight="600" fill="#59636e">Datos</text>
+<g class="g2">
+<path class="l2" d="M725 212L850 248v14L725 226Z" fill="#d5d9de"/>
+<path class="r2" d="M975 212L850 248v14L975 226Z" fill="#c3c8ce"/>
+<path class="t2" d="M850 176L975 212L850 248L725 212Z" fill="#eef0f2"/>
+</g>
+<line x1="989" y1="142" x2="1012" y2="142" stroke="#b6bcc3" stroke-width="1.5" stroke-dasharray="3 5"/>
+<text class="w1" x="1028" y="150" font-size="24" font-weight="600" fill="#59636e">Servidor</text>
+<g class="g1">
+<path class="l1" d="M725 142L850 178v14L725 156Z" fill="#d5d9de"/>
+<path class="r1" d="M975 142L850 178v14L975 156Z" fill="#c3c8ce"/>
+<path class="t1" d="M850 106L975 142L850 178L725 142Z" fill="#eef0f2"/>
+</g>
+<line x1="989" y1="72" x2="1012" y2="72" stroke="#b6bcc3" stroke-width="1.5" stroke-dasharray="3 5"/>
+<text class="w0" x="1028" y="80" font-size="24" font-weight="600" fill="#59636e">Pantalla</text>
+<g class="g0">
+<path class="l0" d="M725 72L850 108v14L725 86Z" fill="#d5d9de"/>
+<path class="r0" d="M975 72L850 108v14L975 86Z" fill="#c3c8ce"/>
+<path class="t0" d="M850 36L975 72L850 108L725 72Z" fill="#eef0f2"/>
+</g>
+</svg>

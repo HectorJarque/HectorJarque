@@ -1,51 +1,52 @@
-<img src="assets/header.svg" alt="Héctor Jarque, desarrollador de software. Webs, aplicaciones y lo que hay detrás." width="100%">
-
-<p align="center">Convierto una idea o una necesidad en algo que funciona: una web, una aplicación o el sistema que la sostiene.<br>Y lo explico sin tecnicismos.</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img src="assets/header-light.svg" alt="Héctor Jarque, desarrollador de software" width="100%">
+</picture>
 
 <p align="center">
-  <a href="https://hjarque.com"><img src="https://img.shields.io/badge/hjarque.com-1f7f74?style=for-the-badge" alt="hjarque.com"></a>
-  <a href="https://portfolio.hjarque.com"><img src="https://img.shields.io/badge/Portfolio-b04a20?style=for-the-badge" alt="Portfolio"></a>
-  <a href="https://demos.hjarque.com"><img src="https://img.shields.io/badge/Demos-1d4e7a?style=for-the-badge" alt="Demos"></a>
-  <a href="https://www.linkedin.com/in/hjarque/"><img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="https://hjarque.com"><img src="https://img.shields.io/badge/hjarque.com-161b22?style=flat-square&logo=googlechrome&logoColor=2fa89a" alt="hjarque.com"></a>
+  <a href="https://www.linkedin.com/in/hjarque/"><img src="https://img.shields.io/badge/LinkedIn-161b22?style=flat-square&logo=linkedin&logoColor=2fa89a" alt="LinkedIn"></a>
 </p>
 
-<br>
+## Sobre mí
 
-<img src="assets/title-projects.svg" alt="En funcionamiento" height="34">
+Soy desarrollador full stack. Trabajo sobre todo con Kotlin, Spring Boot y Angular, y me gusta llevar una aplicación de principio a fin: la pantalla, el servidor, los datos y el despliegue.
 
-<p align="center"><a href="https://hjarque.com"><img src="assets/card-home.svg" alt="hjarque.com: quién soy y qué puedo hacer por un negocio" width="70%"></a></p>
+Tengo experiencia en el sector fintech, donde aprendí a cuidar la fiabilidad y el orden del código.
 
-<p align="center"><a href="https://portfolio.hjarque.com"><img src="assets/card-portfolio.svg" alt="Portfolio: tipos de web, precios y forma de trabajo" width="70%"></a></p>
+Fuera del código: automatización, música y videojuegos.
 
-<p align="center"><a href="https://demos.hjarque.com"><img src="assets/card-demos.svg" alt="Demos: ocho negocios inventados para probarlos como reales" width="70%"></a></p>
+## Mis webs
 
-<br>
+<table>
+  <tr>
+    <td width="33%" align="center" valign="top"><a href="https://hjarque.com"><img src="assets/home.png" alt="Captura de hjarque.com"></a><br><a href="https://hjarque.com"><b>hjarque.com</b></a><br><sub>Mi página principal</sub></td>
+    <td width="33%" align="center" valign="top"><a href="https://portfolio.hjarque.com"><img src="assets/portfolio.png" alt="Captura del portfolio"></a><br><a href="https://portfolio.hjarque.com"><b>Portfolio</b></a><br><sub>Mi trabajo y contacto</sub></td>
+    <td width="33%" align="center" valign="top"><a href="https://demos.hjarque.com"><img src="assets/demos.png" alt="Captura de las demos"></a><br><a href="https://demos.hjarque.com"><b>Demos</b></a><br><sub>Webs de ejemplo interactivas</sub></td>
+  </tr>
+</table>
 
-<img src="assets/title-areas.svg" alt="De qué me encargo" height="34">
+## Con qué trabajo
 
-**Frontend.** Interfaces adaptables, pensadas primero para el móvil.
+**A diario**
 
-<img src="https://skillicons.dev/icons?i=angular,ts,js,html,css" alt="Angular, TypeScript, JavaScript, HTML y CSS" height="48">
+<img src="https://skillicons.dev/icons?i=kotlin,spring,angular,ts,js,html,css,mongodb,git,github" alt="Kotlin, Spring Boot, Angular, TypeScript, JavaScript, HTML, CSS, MongoDB, Git y GitHub" height="44">
 
-**Backend.** APIs REST y lógica de negocio, con una separación clara entre capas.
+**También he usado**
 
-<img src="https://skillicons.dev/icons?i=kotlin,java,spring,nestjs,nodejs,py" alt="Kotlin, Java, Spring Boot, NestJS, Node.js y Python" height="48">
+<img src="https://skillicons.dev/icons?i=java,nestjs,nodejs,py,postgres,androidstudio,gradle" alt="Java, NestJS, Node.js, Python, PostgreSQL, Android Studio y Gradle" height="44">
 
-**Móvil.** Aplicaciones Android nativas.
+**En mi servidor**
 
-<img src="https://skillicons.dev/icons?i=androidstudio,kotlin,gradle" alt="Android Studio, Kotlin y Gradle" height="48">
+<img src="https://skillicons.dev/icons?i=linux,docker,nginx,cloudflare,githubactions" alt="Linux, Docker, nginx, Cloudflare y GitHub Actions" height="44">
 
-**Datos.** Modelado y persistencia en bases de datos documentales y relacionales.
+## Ahora mismo
 
-<img src="https://skillicons.dev/icons?i=mongodb,postgres" alt="MongoDB y PostgreSQL" height="48">
+- Mejorando en arquitectura y diseño de software.
+- Construyendo aplicaciones full stack con Kotlin, Spring Boot y Angular.
+- Diseñando APIs claras y fáciles de mantener.
 
-**Infraestructura.** Despliegue en servidor propio: contenedores en Proxmox, Docker, nginx y Cloudflare Tunnel.
-
-<img src="https://skillicons.dev/icons?i=docker,linux,nginx,cloudflare,git,github,githubactions,idea" alt="Docker, Linux, nginx, Cloudflare, Git, GitHub, GitHub Actions e IntelliJ IDEA" height="48">
-
-<br>
-
-<img src="assets/title-activity.svg" alt="Actividad" height="34">
+## Actividad
 
 <img src="https://raw.githubusercontent.com/HectorJarque/HectorJarque/output/isocalendar.svg" alt="Calendario de actividad de los últimos meses" width="100%">
 
@@ -53,12 +54,10 @@
 <summary><b>English</b></summary>
 <br>
 
-I turn an idea or a need into something that works: a website, an application or the system behind it. And I explain it without jargon.
+I am a full stack developer. I mostly work with Kotlin, Spring Boot and Angular, and I enjoy taking an application from start to finish: the screen, the server, the data and the deployment.
 
-- **Frontend:** responsive, mobile-first interfaces.
-- **Backend:** REST APIs and business logic, with a clear separation between layers.
-- **Mobile:** native Android applications.
-- **Data:** modelling and persistence in document and relational databases.
-- **Infrastructure:** self-hosted deployment: containers on Proxmox, Docker, nginx and Cloudflare Tunnel.
+I have experience in fintech, where I learned to care about reliability and clean code.
+
+Outside coding: automation, music and video games.
 
 </details>
